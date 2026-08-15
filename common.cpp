@@ -47,7 +47,7 @@ std::map<std::string, nvinfer1::Weights> loadWeights(const std::string file) {
 		//}
 		//else {
 			// Load blob
-		uint32_t* val = reinterpret_cast<uint32_t*>(malloc(sizeof(val) * size));
+		uint32_t* val = reinterpret_cast<uint32_t*>(malloc(sizeof(uint32_t) * size));
 		for (uint32_t x = 0, y = size; x < y; ++x)
 		{
 			input >> std::hex >> val[x];
